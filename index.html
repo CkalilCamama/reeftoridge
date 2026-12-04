@@ -14,7 +14,8 @@
 
 <nav class="glass" aria-label="Main">
   <b>Reef to Ridge</b>
-  <ul>
+  <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
+  <ul id="navlinks">
     <li><a href="#numbers">Numbers</a></li><li><a href="#drivers">Drivers</a></li><li><a href="#places">Places</a></li>
     <li><a href="#triangle">Coral Triangle</a></li><li><a href="#response">Response</a></li><li><a href="#sources">Sources</a></li>
   </ul>
@@ -42,7 +43,7 @@
   <svg class="coral" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220V120Q60 60 110 120Q170 30 230 120Q300 70 360 130Q440 40 520 130Q600 80 680 140Q760 40 840 130Q920 70 1000 120Q1080 20 1160 120Q1240 60 1300 130Q1380 80 1440 120V220Z" fill="#0b4a5c" opacity=".7"/><path d="M0 220V160Q50 110 100 160Q170 90 240 160Q320 120 400 165Q480 100 560 165Q650 130 730 170Q820 100 900 165Q990 120 1070 165Q1160 90 1240 160Q1330 120 1440 160V220Z" fill="#04202e"/></svg>
   <h1 class="title">Reef to<br>Ridge</h1>
   <div class="below wrap">
-    <p class="lede">Life is thinning out across the Asia-Pacific.</p>
+    <p class="lede">Life is thinning out across the <span style="white-space:nowrap">Asia-Pacific.</span></p>
     <p class="sub">The region holds some of the richest ecosystems on Earth, and it is losing species fast. These are the numbers, the causes, and what can still change.</p>
     <a class="btn" href="#numbers">See the numbers</a>
     <div class="glass-row">
@@ -80,12 +81,12 @@
   <h2>Six pressures, one pattern</h2>
   <p class="lead">Each pressure compounds the others. Hover, focus or tap a card to see what sits behind it.</p>
   <div class="flips">
-    <div class="flip t1" tabindex="0"><div class="in"><div class="f"><img src="images/threat-deforestation.jpg" alt="" onerror="this.remove()"><h3>Farmland replaces forest</h3><small>Flip</small></div><div class="b"><h3>Crops lead future losses</h3><p>Scenarios show crop production has the greatest influence on future biodiversity loss in South-East, North-East and South Asia.</p></div></div></div>
-    <div class="flip t2" tabindex="0"><div class="in"><div class="f"><img src="images/threat-plastic.jpg" alt="" onerror="this.remove()"><h3>Waste in the water</h3><small>Flip</small></div><div class="b"><h3>Plastic in the rivers</h3><p>8 of the 10 rivers carrying the most plastic waste are in Asia. That waste accounts for 88 to 95% of the plastic load in the oceans.</p></div></div></div>
-    <div class="flip t3" tabindex="0"><div class="in"><div class="f"><img src="images/threat-bleaching.jpg" alt="" onerror="this.remove()"><h3>A warming ocean</h3><small>Flip</small></div><div class="b"><h3>Up to 90% of corals</h3><p>Projected severe degradation by 2050. In Western Asia and Oceania, climate change is expected to be the main driver of loss.</p></div></div></div>
-    <div class="flip t4" tabindex="0"><div class="in"><div class="f"><img src="images/threat-fishing.jpg" alt="" onerror="this.remove()"><h3>Taking too much</h3><small>Flip</small></div><div class="b"><h3>Fish stocks at risk</h3><p>If unsustainable fishing continues, the assessment projects no exploitable fish stocks left in the region by as early as 2048.</p></div></div></div>
-    <div class="flip t5" tabindex="0"><div class="in"><div class="f"><img src="images/threat-invasive.jpg" alt="" onerror="this.remove()"><h3>Newcomers</h3><small>Flip</small></div><div class="b"><h3>Invasive species</h3><p>Among the most serious drivers of loss, especially on oceanic islands and coastlines. In Australia, foxes and cats drove the highest mammal extinction rate of any continent.</p></div></div></div>
-    <div class="flip t6" tabindex="0"><div class="in"><div class="f"><img src="images/threat-wildlife-trade.jpg" alt="" onerror="this.remove()"><h3>Wildlife trade</h3><small>Flip</small></div><div class="b"><h3>Wildlife trade</h3><p>A large regional trade in wildlife for food, traditional medicine, ornaments and pets is causing species decline in some countries.</p></div></div></div>
+    <div role="button" class="flip t1" tabindex="0"><div class="in"><div class="f"><img src="images/threat-deforestation.jpg" alt="" onerror="this.remove()"><h3>Farmland replaces forest</h3><small>Flip</small></div><div class="b"><h3>Crops lead future losses</h3><p>Scenarios show crop production has the greatest influence on future biodiversity loss in South-East, North-East and South Asia.</p></div></div></div>
+    <div role="button" class="flip t2" tabindex="0"><div class="in"><div class="f"><img src="images/threat-plastic.jpg" alt="" onerror="this.remove()"><h3>Waste in the water</h3><small>Flip</small></div><div class="b"><h3>Plastic in the rivers</h3><p>8 of the 10 rivers carrying the most plastic waste are in Asia. That waste accounts for 88 to 95% of the plastic load in the oceans.</p></div></div></div>
+    <div role="button" class="flip t3" tabindex="0"><div class="in"><div class="f"><img src="images/threat-bleaching.jpg" alt="" onerror="this.remove()"><h3>A warming ocean</h3><small>Flip</small></div><div class="b"><h3>Up to 90% of corals</h3><p>Projected severe degradation by 2050. In Western Asia and Oceania, climate change is expected to be the main driver of loss.</p></div></div></div>
+    <div role="button" class="flip t4" tabindex="0"><div class="in"><div class="f"><img src="images/threat-fishing.jpg" alt="" onerror="this.remove()"><h3>Taking too much</h3><small>Flip</small></div><div class="b"><h3>Fish stocks at risk</h3><p>If unsustainable fishing continues, the assessment projects no exploitable fish stocks left in the region by as early as 2048.</p></div></div></div>
+    <div role="button" class="flip t5" tabindex="0"><div class="in"><div class="f"><img src="images/threat-invasive.jpg" alt="" onerror="this.remove()"><h3>Newcomers</h3><small>Flip</small></div><div class="b"><h3>Invasive species</h3><p>Among the most serious drivers of loss, especially on oceanic islands and coastlines. In Australia, foxes and cats drove the highest mammal extinction rate of any continent.</p></div></div></div>
+    <div role="button" class="flip t6" tabindex="0"><div class="in"><div class="f"><img src="images/threat-wildlife-trade.jpg" alt="" onerror="this.remove()"><h3>Wildlife trade</h3><small>Flip</small></div><div class="b"><h3>Wildlife trade</h3><p>A large regional trade in wildlife for food, traditional medicine, ornaments and pets is causing species decline in some countries.</p></div></div></div>
   </div>
 </div></section>
 
