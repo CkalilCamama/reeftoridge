@@ -17,7 +17,7 @@
   <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
   <ul id="navlinks">
     <li><a href="#numbers">Numbers</a></li><li><a href="#drivers">Drivers</a></li><li><a href="#now">Now</a></li><li><a href="#places">Places</a></li>
-    <li><a href="#triangle">Coral Triangle</a></li><li><a href="#response">Response</a></li><li><a href="#sources">Sources</a></li>
+    <li><a href="#triangle">Coral Triangle</a></li><li><a href="#solutions">Solutions</a></li><li><a href="#sources">Sources</a></li>
   </ul>
 </nav>
 
@@ -62,6 +62,16 @@
     <article class="stat glass"><strong data-count="12.9" data-suffix="%" data-dec="1">0</strong><p>fall in South-East Asia's forest cover from 1990 to 2015, driven largely by palm oil, pulp, rubber and timber.</p></article>
     <article class="stat glass"><strong data-count="90" data-suffix="%">0</strong><p>Projected severe degradation of up to 90% of corals by 2050, even under conservative climate scenarios.</p></article>
     <article class="stat glass"><strong data-count="4.5" data-suffix="B" data-dec="1">0</strong><p>people live in the region, almost 60% of the world, and rely on its nature for food, water, energy and health.</p></article>
+  </div>
+
+  <div class="mapbox glass">
+    <h3>Where is the Asia-Pacific?</h3>
+    <p class="cap">The five subregions used in the IPBES assessment. Tap a name or a country to learn more.</p>
+    <div id="apmap" role="img" aria-label="Map of the Asia-Pacific showing five subregions: Western Asia, South Asia, North-East Asia, South-East Asia and Oceania"><p class="mapmsg">Loading map…</p></div>
+    <p class="maphint">Swipe the map sideways to see the whole region.</p>
+    <div class="legend" id="maplegend"></div>
+    <p class="mapinfo" id="mapinfo" aria-live="polite">Select a subregion to highlight it.</p>
+    <p class="fn">Map data: Natural Earth via world-atlas. Boundaries are illustrative and do not imply endorsement of any territorial claim.</p>
   </div>
 
   <div class="chart glass" id="chart">
@@ -162,34 +172,42 @@
     <article class="stat glass"><strong data-count="13.8" data-suffix="%" data-dec="1">0</strong><p>growth in marine protected-area coverage, 2004 to 2017.</p></article>
     <article class="stat glass"><strong data-count="0.3" data-suffix="%" data-dec="1">0</strong><p>growth in terrestrial protected-area coverage over the same period. Despite this, the rate of species loss has not slowed.</p></article>
   </div>
-  <div class="acts">
-    <div class="act glass"><h3>Build biodiversity into farming, fishing and energy</h3><p>Conservation works best when it is part of the sectors causing pressure.</p></div>
-    <div class="act glass"><h3>Involve local communities</h3><p>People who live beside ecosystems are often their best stewards.</p></div>
-    <div class="act glass"><h3>Cooperate across borders</h3><p>Reefs, rivers and migrating species ignore national boundaries.</p></div>
-    <div class="act glass"><h3>Cut waste and pollution</h3><p>Better solid-waste management removes a major stressor on rivers and seas.</p></div>
-  </div>
+</div></section>
 
-  <div class="sol">
-    <p class="kick">WHAT'S WORKING</p>
-    <h3 class="sol-h">Solutions already making a difference</h3>
-    <p class="lead">Three recent reports show that community-led conservation can bring reefs, forests and species back.</p>
-    <div class="ngrid">
-      <article class="ncard glass">
+<section class="solutions" id="solutions"><div class="wrap">
+  <p class="kick">SOLUTIONS</p>
+  <h2>It is not too late</h2>
+  <p class="lead">Decline is not destiny. Where policy, money and local people line up, forests grow back, reefs recover and rare animals return.</p>
+  <div class="stats solstats">
+    <article class="stat"><strong data-count="22.9" data-suffix="%" data-dec="1">0</strong><p>growth in forest cover in North-East Asia, 1990 to 2015, through policies and instruments.</p></article>
+    <article class="stat"><strong data-count="5.8" data-suffix="%" data-dec="1">0</strong><p>growth in forest cover in South Asia over the same period, while South-East Asia lost 12.9%.</p></article>
+  </div>
+  <h3 class="subh">Six moves that work</h3>
+  <div class="pillars">
+    <article class="pillar"><span class="num">01</span><span class="tag2">Answers habitat loss</span><h3>Protect what matters most</h3><p>Protected areas have grown, but they often miss the places richest in wildlife. Target the key biodiversity areas first, then manage them well.</p></article>
+    <article class="pillar"><span class="num">02</span><span class="tag2">Answers reef and forest decline</span><h3>Restore what is damaged</h3><p>Restoration works at local scale. At a Sabah reef site, hard coral cover rose from 15% to 27% in two years.</p></article>
+    <article class="pillar"><span class="num">03</span><span class="tag2">Answers weak enforcement</span><h3>Put communities in charge</h3><p>Local and Indigenous people guard the last wild habitat of the Philippine crocodile and patrol Sabah's reefs as honorary rangers.</p></article>
+    <article class="pillar"><span class="num">04</span><span class="tag2">Answers farmland replacing forest</span><h3>Fix the sectors causing pressure</h3><p>Policy can turn trends around: forest cover grew in North-East and South Asia while South-East Asia lost it.</p></article>
+    <article class="pillar"><span class="num">05</span><span class="tag2">Answers shared reefs and rivers</span><h3>Cooperate across borders</h3><p>Six nations share the Coral Triangle, and the Kailash initiative manages one mountain landscape across borders.</p></article>
+    <article class="pillar"><span class="num">06</span><span class="tag2">Answers knowledge gaps</span><h3>Count what is there</h3><p>Annual counts guide tamaraw protection, while many Philippine species are still too poorly studied to assess.</p></article>
+  </div>
+  <h3 class="subh">Proof it works</h3>
+  <div class="ngrid proofgrid">
+      <article class="ncard">
         <!-- Photo slot: images/solution-coral.jpg -->
-        <div class="nimg photo"><span class="date">Nov 2026</span><img src="images/solution-coral.jpg" alt="Community members restoring coral in Sabah" onerror="this.remove()"></div>
-        <div class="nb"><h3>Islanders are rebuilding Sabah's reefs</h3><p>Trained local youths in Tun Sakaran Marine Park installed 510 Reef Stars and 7,175 coral fragments. Coral survival reached about 79%, and the restored area hosts 78 fish species versus 40 outside it.</p><a href="https://www.nst.com.my/amp/news/regional/2026/11/1584452/island-communities-help-restore-sabahs-coral-reefs" target="_blank" rel="noopener">Read at New Straits Times <span aria-hidden="true">&#8599;</span></a></div>
+        <div class="nimg photo"><span class="date">Nov 2026</span><img src="images/solution-coral.jpg" alt="Community members restoring coral in Sabah" onerror="this.remove()"><div class="big"><strong>15% &rarr; 27%</strong><span>hard coral cover, 2023 to 2025</span></div></div>
+        <div class="nb"><h3>Island youths are rebuilding Sabah's reefs</h3><p>Trained local youths in Tun Sakaran Marine Park installed 510 Reef Stars and 7,175 coral fragments. About 79% of the coral had survived by December 2024.</p><p class="caveat"><b>Keep in mind:</b> one community site, reported in Reef Check Malaysia's own impact report.</p><a href="https://www.nst.com.my/amp/news/regional/2026/11/1584452/island-communities-help-restore-sabahs-coral-reefs" target="_blank" rel="noopener">Read at New Straits Times <span aria-hidden="true">&#8599;</span></a></div>
       </article>
-      <article class="ncard glass">
+      <article class="ncard">
         <!-- Photo slot: images/solution-crocodile.jpg -->
-        <div class="nimg photo"><span class="date">Sep 2025</span><img src="images/solution-crocodile.jpg" alt="Philippine crocodile" onerror="this.remove()"></div>
-        <div class="nb"><h3>Philippine crocodiles are coming back</h3><p>With Indigenous communities and trained sanctuary guards, wild crocodiles in a northern Philippine region rose from one adult in 1999 to 125 individuals by 2024. The species is still critically endangered.</p><a href="https://news.mongabay.com/2025/09/indigenous-elders-push-for-comeback-of-the-revered-philippine-crocodile-photos" target="_blank" rel="noopener">Read at Mongabay <span aria-hidden="true">&#8599;</span></a></div>
+        <div class="nimg photo"><span class="date">Sep 2025</span><img src="images/solution-crocodile.jpg" alt="Philippine crocodile" onerror="this.remove()"><div class="big"><strong>1 &rarr; 125</strong><span>wild crocodiles in San Mariano, 1999 to 2024</span></div></div>
+        <div class="nb"><h3>Philippine crocodiles are coming back</h3><p>Eight community sanctuaries, guided by Agta, Ilocano and Kalinga peoples and watched by trained guards, helped the wild population recover.</p><p class="caveat"><b>Keep in mind:</b> only 17 of the 125 are adults, and the species is still critically endangered.</p><a href="https://news.mongabay.com/2025/09/indigenous-elders-push-for-comeback-of-the-revered-philippine-crocodile-photos" target="_blank" rel="noopener">Read at Mongabay <span aria-hidden="true">&#8599;</span></a></div>
       </article>
-      <article class="ncard glass">
-        <!-- Photo slot: images/solution-mangrove.jpg -->
-        <div class="nimg photo"><span class="date">Oct 2026</span><img src="images/solution-mangrove.jpg" alt="Mangrove seedlings planted in Bataan" onerror="this.remove()"></div>
-        <div class="nb"><h3>Smarter mangrove planting in Bataan</h3><p>Matching species to site conditions gave about 75% seedling survival, versus 10 to 20% in unmanaged areas. Monitors recorded 19 species returning. This is a sponsored company supplement.</p><a href="https://www.philstar.com/other-sections/supplements/2026/10/31/2560458/bayanihan-powers-mangrove-stewardship-activities-bataan" target="_blank" rel="noopener">Read at Philstar <span aria-hidden="true">&#8599;</span></a></div>
+      <article class="ncard">
+        <!-- Photo slot: images/solution-tamaraw.jpg -->
+        <div class="nimg photo"><span class="date">Oct 2026</span><img src="images/solution-tamaraw.jpg" alt="Tamaraw in Mindoro" onerror="this.remove()"><div class="big"><strong>+11.8%</strong><span>tamaraws counted, 380 in 2025 to 425 in 2026</span></div></div>
+        <div class="nb"><h3>Mindoro's tamaraw herd is growing</h3><p>DENR credits habitat protection, scientific monitoring, law enforcement and community participation in Mounts Iglit-Baco Natural Park.</p><p class="caveat"><b>Keep in mind:</b> the species is still critically endangered, and the count covers the park's core zone.</p><a href="https://tribune.net.ph/amp/story/2026/10/08/toyota-philippines-gives-p3m-to-save-mindoro-tamaraw" target="_blank" rel="noopener">Read at Daily Tribune <span aria-hidden="true">&#8599;</span></a></div>
       </article>
-    </div>
   </div>
 </div></section>
 
@@ -201,14 +219,80 @@
     <li><a href="https://www.unep.org/news-and-stories/story/scientists-warn-dangerous-decline-asia-pacifics-biodiversity" target="_blank" rel="noopener">UNEP (2018). Scientists warn of dangerous decline in Asia-Pacific's biodiversity. Source for "60+ countries".</a></li>
     <li><a href="https://www.philchm.ph/status-of-philippine-biodiversity-2/" target="_blank" rel="noopener">Philippine Clearing House Mechanism, DENR Biodiversity Management Bureau. Status of Philippine biodiversity.</a></li>
     <li>Recent news: <a href="https://news.mongabay.com/2026/04/indonesias-deforestation-surges-66-in-2025-reversing-years-of-decline/" target="_blank" rel="noopener">Mongabay (Apr 2026), Indonesia forest loss</a>; <a href="https://www.dawn.com/news/2040668" target="_blank" rel="noopener">Dawn / Jakarta Post (Oct 2026), Tapanuli orangutan</a>; <a href="https://news.mongabay.com/2025/10/study-warns-up-to-a-quarter-of-philippine-vertebrates-risk-extinction/" target="_blank" rel="noopener">Mongabay (Oct 2025), Philippine vertebrates; Tanalgo et al. 2025, Science of the Total Environment</a>; <a href="https://www.aims.gov.au/information-centre/news-and-stories/australias-reefs-follow-trend-global-coral-cover-decline" target="_blank" rel="noopener">AIMS (Aug 2026), GCRMN Status of the World's Coral Reefs 2025</a>.</li>
-    <li>Solutions news: <a href="https://www.nst.com.my/amp/news/regional/2026/11/1584452/island-communities-help-restore-sabahs-coral-reefs" target="_blank" rel="noopener">New Straits Times (Nov 2026), Sabah coral restoration, citing Reef Check Malaysia 2021-2025 Impact Report</a>; <a href="https://news.mongabay.com/2025/09/indigenous-elders-push-for-comeback-of-the-revered-philippine-crocodile-photos" target="_blank" rel="noopener">Mongabay (Sep 2025), Philippine crocodile recovery</a>; <a href="https://www.philstar.com/other-sections/supplements/2026/10/31/2560458/bayanihan-powers-mangrove-stewardship-activities-bataan" target="_blank" rel="noopener">Philstar (Oct 2026), Bataan mangroves, sponsored AboitizPower supplement</a>.</li>
+    <li>Solutions news: <a href="https://www.nst.com.my/amp/news/regional/2026/11/1584452/island-communities-help-restore-sabahs-coral-reefs" target="_blank" rel="noopener">New Straits Times (Nov 2026), Sabah coral restoration, citing Reef Check Malaysia 2021-2025 Impact Report</a>; <a href="https://news.mongabay.com/2025/09/indigenous-elders-push-for-comeback-of-the-revered-philippine-crocodile-photos" target="_blank" rel="noopener">Mongabay (Sep 2025), Philippine crocodile recovery</a>; <a href="https://tribune.net.ph/amp/story/2026/10/08/toyota-philippines-gives-p3m-to-save-mindoro-tamaraw" target="_blank" rel="noopener">Daily Tribune (Oct 2026), tamaraw population count</a>.</li>
+    <li>Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> via <a href="https://github.com/topojson/world-atlas" target="_blank" rel="noopener">world-atlas</a>; subregion membership as in the <a href="https://www.igb-berlin.de/sites/default/files/media-files/download-files/ipbes-regions.pdf" target="_blank" rel="noopener">IPBES regions list</a>.</li>
     <li><a href="https://wwf.panda.org/knowledge_hub/where_we_work/coraltriangle" target="_blank" rel="noopener">WWF. The Coral Triangle: facts and figures.</a></li>
     <li><a href="https://www.adb.org/multimedia/coral-triangle/index.html" target="_blank" rel="noopener">Asian Development Bank. The Coral Triangle.</a></li>
   </ol>
   <p class="foot">Regional figures are from the 2018 IPBES assessment and may have been updated since. Projections (corals, fish stocks, Sundaland extinctions) are model-based scenarios, not observed losses.</p>
 </div></section>
 
-<footer>Reef to Ridge · Biodiversity loss in the Asia-Pacific</footer>
+<footer>
+  <a class="totop" href="#top"><span aria-hidden="true">&#8593;</span> Back to top</a>
+  <p>Reef to Ridge · Biodiversity loss in the Asia-Pacific</p>
+</footer>
 <script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+  var box=document.getElementById('apmap'),info=document.getElementById('mapinfo'),legend=document.getElementById('maplegend');
+  function fail(){box.innerHTML='<p class="mapmsg">The map could not load. Check your internet connection and refresh the page.</p>';}
+  if(!window.d3||!window.topojson){fail();return;}
+  var regions=[
+    {n:'Western Asia',c:'#c9772f',t:'Climate change is expected to be the main driver of biodiversity loss.',m:'Bahrain|Kuwait|Oman|Qatar|Saudi Arabia|United Arab Emirates|Yemen|Iraq|Jordan|Lebanon|Palestine|Syria'},
+    {n:'South Asia',c:'#8a5fa8',t:'Forest cover grew 5.8% from 1990 to 2015.',m:'Afghanistan|Bangladesh|Bhutan|India|Iran|Maldives|Nepal|Pakistan|Sri Lanka'},
+    {n:'North-East Asia',c:'#2f6f9f',t:'Forest cover grew 22.9% from 1990 to 2015.',m:'China|Japan|Mongolia|North Korea|South Korea|Taiwan|Hong Kong|Macao'},
+    {n:'South-East Asia',c:'#3f7d4e',t:'Forest cover fell 12.9% from 1990 to 2015. The Philippines is in this subregion.',m:'Brunei|Cambodia|Indonesia|Laos|Malaysia|Myanmar|Philippines|Singapore|Thailand|Timor-Leste|Vietnam'},
+    {n:'Oceania',c:'#c0455a',t:'Climate change is expected to be the main driver of biodiversity loss.',m:'Australia|Fiji|Kiribati|Marshall Is.|Micronesia|Nauru|New Zealand|Palau|Papua New Guinea|Samoa|Solomon Is.|Tonga|Vanuatu|Cook Is.|New Caledonia|American Samoa|Fr. Polynesia|Niue|Guam|N. Mariana Is.|Pitcairn Is.|Wallis and Futuna Is.'}
+  ];
+  var by={};regions.forEach(function(r){r.m.split('|').forEach(function(n){by[n]=r;});});
+  var selected=null;
+
+  d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json').then(function(world){
+    var all=topojson.feature(world,world.objects.countries).features;
+    var W=1000,H=620;
+    /* centred on the Pacific so the islands are not split at the date line */
+    var proj=d3.geoEquirectangular().rotate([-128,0]).scale(W/(190*Math.PI/180)).center([0,3]).translate([W/2,H/2]);
+    var path=d3.geoPath(proj);
+    box.innerHTML='';
+    var svg=d3.select(box).append('svg').attr('viewBox','0 0 '+W+' '+H).attr('aria-hidden','true');
+    var land=svg.append('g').selectAll('path').data(all).join('path').attr('d',path)
+      .attr('fill',function(d){var r=by[d.properties.name];return r?r.c:'#f4f2ea';})
+      .attr('stroke','#fff').attr('stroke-width',.6);
+    /* dots so that very small island states stay visible */
+    var small=all.filter(function(d){return by[d.properties.name]&&path.area(d)<25;});
+    var dots=svg.append('g').selectAll('circle').data(small).join('circle')
+      .attr('transform',function(d){return 'translate('+proj(d3.geoCentroid(d))+')';})
+      .attr('r',4).attr('fill',function(d){return by[d.properties.name].c;}).attr('stroke','#fff');
+    var marks=land.filter(function(d){return by[d.properties.name];});
+    [marks,dots].forEach(function(sel){
+      sel.style('cursor','pointer').on('click',function(ev,d){show(by[d.properties.name],d.properties.name);})
+        .append('title').text(function(d){return d.properties.name+' · '+by[d.properties.name].n;});
+    });
+    var ph=proj([122,12.5]);
+    svg.append('text').attr('x',ph[0]+30).attr('y',ph[1]).text('Philippines')
+      .attr('font-size',20).attr('font-weight',700).attr('fill','#0c2a2c')
+      .attr('stroke','#fff').attr('stroke-width',4).attr('paint-order','stroke');
+
+    /* on phones, start the swipeable map centred near the Philippines */
+    box.scrollLeft=ph[0]/W*box.scrollWidth-box.clientWidth/2;
+
+    function show(r,country){
+      selected=(!country&&selected===r)?null:r;
+      function op(d){var x=by[d.properties.name];return !selected||!x||x===selected?1:.25;}
+      land.attr('opacity',op);dots.attr('opacity',op);
+      legend.querySelectorAll('button').forEach(function(b,i){b.setAttribute('aria-pressed',regions[i]===selected);});
+      info.textContent=selected?(country?country+', ':'')+selected.n+': '+selected.t:'Select a subregion to highlight it.';
+    }
+    regions.forEach(function(r){
+      var b=document.createElement('button');b.type='button';b.style.setProperty('--c',r.c);
+      b.setAttribute('aria-pressed','false');b.innerHTML='<i></i>'+r.n;
+      b.onclick=function(){show(r);};legend.appendChild(b);
+    });
+  }).catch(fail);
+})();
+</script>
+
 </body>
 </html>
